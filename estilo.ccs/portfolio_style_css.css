@@ -1,0 +1,123 @@
+/* ================================
+   ESTILOS GERAIS DO SITE
+   Tema padrão: Azul claro
+   ================================ */
+
+:root {
+    --cor-fundo: #e7f1ff;
+    --cor-texto: #0a1a33;
+    --cor-destaque: #4a8cff;
+    --cor-branco: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: 0.3s ease;
+}
+
+/* ================================
+   TEMA ESCURO
+   ================================ */
+body.dark {
+    --cor-fundo: #0f0f0f;
+    --cor-texto: #f0f0f0;
+    --cor-destaque: #4a8cff;
+}
+
+/* ================================
+   MENU SUPERIOR FIXO
+   ================================ */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: var(--cor-branco);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.logo {
+    margin: 0;
+    color: var(--cor-destaque);
+    font-size: 20px;
+}
+
+.menu a {
+    margin-left: 15px;
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: var(--cor-destaque);
+}
+
+/* ================================
+   SEÇÕES
+   ================================ */
+.secao {
+    padding: 120px 20px 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: var(--cor-destaque);
+}
+
+/* ================================
+   FORMULÁRIO DE CONTATO
+   ================================ */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background-color: var(--cor-destaque);
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* ================================
+   BOTÃO DE MUDAR TEMA
+   ================================ */
+#toggleTheme {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background: var(--cor-destaque);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
